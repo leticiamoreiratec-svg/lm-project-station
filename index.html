@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LM Project Station — Ferramentas de Engenharia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#13111F">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="LM Project Station — início">
+    <span class="brand-logo" id="brandMark"></span>
+  </a>
+  <nav class="topnav" id="topnav"></nav>
+  <button class="cmdk-btn" id="cmdkBtn" title="Buscar ferramenta (Ctrl+K)">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <span>Buscar</span><kbd>Ctrl K</kbd>
+  </button>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <div class="foot-top">
+    <div class="foot-logo" id="footLogo"></div>
+    <p>Ferramentas de engenharia para projetos elétricos, fotovoltaicos e BIM.<br>Técnica completa · Inovadora · Intransponível.</p>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="yr"></span> LM Project Station · lmtoolstation.com</span>
+    <span>Resultados de apoio ao projeto. Confira sempre com a norma vigente e o responsável técnico.</span>
+  </div>
+</footer>
+
+<div class="cmdk" id="cmdk" hidden>
+  <div class="cmdk-panel">
+    <div class="cmdk-input"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cmdkInput" placeholder="Buscar ferramentas, normas, cálculos…" autocomplete="off"></div>
+    <div class="cmdk-list" id="cmdkList"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/core.js"></script>
+<script src="js/data/nbr5410-ampacidade.js"></script>
+<script src="js/data/nbr5410.js"></script>
+<script src="js/tools/edu-core.js"></script>
+<script src="js/tools/el-ohm.js"></script>
+<script src="js/tools/el-resistores.js"></script>
+<script src="js/tools/el-cores.js"></script>
+<script src="js/tools/el-kirchhoff.js"></script>
+<script src="js/tools/el-multimetro.js"></script>
+<script src="js/tools/el-eletrostatica.js"></script>
+<script src="js/tools/el-magnetismo.js"></script>
+<script src="js/tools/el-rc-rl.js"></script>
+<script src="js/tools/el-ca.js"></script>
+<script src="js/tools/el-rlc.js"></script>
+<script src="js/tools/triangulo.js"></script>
+<script src="js/tools/el-trifasico.js"></script>
+<script src="js/tools/fv-dimensionamento.js"></script>
+<script src="js/tools/fv-geracao.js"></script>
+<script src="js/tools/nbr5410.js"></script>
+<script src="js/tools/nbr5410-tabelas.js"></script>
+
+<script src="js/tools/esquemas.js"></script>
+<script src="js/tools/esquemas-3d.js"></script>
+<script src="js/tools/revit-atalhos.js"></script>
+<script src="js/covers.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
