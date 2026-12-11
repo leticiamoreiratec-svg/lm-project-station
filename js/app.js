@@ -88,6 +88,10 @@ function inkTabs(){
   const act=$('.cat-tab.active',box); requestAnimationFrame(()=>act&&go(act));
   $$('.cat-tab',box).forEach(b=>{ b.addEventListener('mouseenter',()=>go(b)); });
   box.addEventListener('mouseleave',()=>act&&go(act));
+  const edge=()=>box.classList.toggle('at-end',box.scrollLeft+box.clientWidth>=box.scrollWidth-4);
+  box.addEventListener('scroll',edge,{passive:true}); edge();
+  if(act&&box.scrollWidth>box.clientWidth) box.scrollLeft=Math.max(0,act.offsetLeft-24);
+  window.addEventListener('resize',()=>{ act&&go(act); edge(); });
 }
 
 /* parallax + contagem dos números */
